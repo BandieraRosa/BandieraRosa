@@ -2,9 +2,14 @@
 
 ### 感觉如鱼失水的软件工程大二学生
 
-> 是撞破牢笼的知更鸟，
->
-> 在斑斓影子下捉迷藏。
+> 所以我们踩着脏的球鞋
+> 
+> 一起在⾳乐中跳舞
+> 
+> 把所有难以⾔喻的感受
+> 
+> 对着新⽉告解
+
 
 🔭 **正在学习**：机器视觉、深度学习、`ROS2`、`Vue3`
 
@@ -42,10 +47,3 @@ And...anxious about developing ability on `C++`.
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=BandieraRosa&limit=6&theme=radical&combine_all_yearly_contributions=true)
-
----
-
-[![](https://visitcount.itsvg.in/api?id=BandieraRosa&icon=2&color=0)](https://visitcount.itsvg.in)
