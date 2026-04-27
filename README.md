@@ -2,14 +2,7 @@
 
 ### 感觉如鱼失水的软件工程大二学生
 
-> 所以我们踩着脏的球鞋
-> 
-> 一起在⾳乐中跳舞
-> 
-> 把所有难以⾔喻的感受
-> 
-> 对着新⽉告解
-
+![](https://github-readme-poem.vercel.app/api?source=true&mode=random)
 
 🔭 **正在学习**：机器视觉、深度学习、`ROS2`、`Vue3`
 
@@ -17,9 +10,7 @@
 
 <br/>
 
-> *Too young to die*
-> 
-> *As a junk in your heart shape*
+![](https://github-readme-poem.vercel.app/api?lang=en&source=true&mode=random)
 
 Currently learning: `Machine Vision`, `Deep Learning`, `ROS2`, `Vue3`
 
