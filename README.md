@@ -1,6 +1,8 @@
 # 💫 About Me
 
-### 感觉如鱼失水的软件工程大二学生
+**感觉如鱼失水的软件工程大二学生**
+
+**QDU 计院最阴暗忧郁之人**
 
 ![](https://github-readme-poem.vercel.app/api?source=true&mode=random)
 
@@ -8,7 +10,9 @@
 
 🌱 **当前状态**：焦虑于如何提升自己的 C++/视觉开发能力。
 
-<br/>
+
+
+
 
 ![](https://github-readme-poem.vercel.app/api?lang=en&source=true&mode=random)
 
@@ -17,9 +21,11 @@ Currently learning: `Machine Vision`, `Deep Learning`, `ROS2`, `Vue3`
 And...anxious about developing ability on `C++`.
 
 ## 🌐 Socials
+
 [![email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:3132716198@qq.com) 
 
 # 💻 Tech Stack
+
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -36,5 +42,7 @@ And...anxious about developing ability on `C++`.
   <img src="https://github-readme-stats-own-xi.vercel.app/api/top-langs/?username=BandieraRosa&theme=radical&hide_border=false&count_private=true&layout=compact&hide=XSLT&size_weight=0.5&count_weight=0.5" height="180" />
 </div>
 
+
 ### ✍️ Random Dev Quote
+
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
