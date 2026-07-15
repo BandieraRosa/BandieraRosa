@@ -1,24 +1,21 @@
 # 💫 About Me
 
-**感觉如鱼失水的软件工程大二学生**
+**感觉如鱼失水的软件工程准大三学生**
 
 **QDU 计院最阴暗忧郁之人**
 
 ![](https://github-readme-poem.vercel.app/api?source=true&mode=random)
 
-🔭 **正在学习**：机器视觉、深度学习、`ROS2`、`Vue3`
+🔭 **正在学习**：机器视觉、深度学习、`ROS2`、`Agent dev`
 
-🌱 **当前状态**：焦虑于如何提升自己的 C++/视觉开发能力。
-
-
-
+🌱 **当前状态**：焦虑于如何提升自己的工程能力。
 
 
 ![](https://github-readme-poem.vercel.app/api?lang=en&source=true&mode=random)
 
-Currently learning: `Machine Vision`, `Deep Learning`, `ROS2`, `Vue3`
+Currently learning: `Machine Vision`, `Deep Learning`, `ROS2`、`Agent dev`
 
-And...anxious about developing ability on `C++`.
+And...anxious about developing ability on engineering.
 
 ## 🌐 Socials
 
@@ -32,7 +29,6 @@ And...anxious about developing ability on `C++`.
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![ROS](https://img.shields.io/badge/ros-%230A0FF9.svg?style=for-the-badge&logo=ros&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) 
 
 
 # 📊 GitHub Stats
