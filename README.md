@@ -6,7 +6,7 @@
 
 <!-- ![](https://github-readme-poem.vercel.app/api?source=true&mode=random) -->
 
-🔭 **正在学习**：SLAM、Navigation、`ROS2`
+🔭 **正在学习**：`SLAM`、`Navigation`、`ROS2`
 
 🌱 **当前状态**：焦虑于如何提升自己的工程能力。
 
