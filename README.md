@@ -4,14 +4,14 @@
 
 **你再也找不到像我這樣可愛有歌品的情绪少女了**
 
-![](https://github-readme-poem.vercel.app/api?source=true&mode=random)
+<!-- ![](https://github-readme-poem.vercel.app/api?source=true&mode=random) -->
 
 🔭 **正在学习**：SLAM、Navigation、`ROS2`
 
 🌱 **当前状态**：焦虑于如何提升自己的工程能力。
 
 
-![](https://github-readme-poem.vercel.app/api?lang=en&source=true&mode=random)
+<!-- ![](https://github-readme-poem.vercel.app/api?lang=en&source=true&mode=random) -->
 
 Currently learning: `SLAM`, `Navigation`, `ROS2`
 
@@ -30,14 +30,14 @@ And...anxious about developing ability on engineering.
 ![ROS](https://img.shields.io/badge/ros-%230A0FF9.svg?style=for-the-badge&logo=ros&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
 
-<!--
+
 # 📊 GitHub Stats
 
 <div>
   <img src="https://github-readme-stats-own-xi.vercel.app/api?username=BandieraRosa&theme=radical&hide_border=false&include_all_commits=true&count_private=true&hide=issues,prs&line_height=30" height="180" />
   <img src="https://github-readme-stats-own-xi.vercel.app/api/top-langs/?username=BandieraRosa&theme=radical&hide_border=false&count_private=true&layout=compact&hide=XSLT&size_weight=0.5&count_weight=0.5" height="180" />
 </div>
- -->
+
 
 ### ✍️ Random Dev Quote
 
