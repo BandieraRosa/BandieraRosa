@@ -4,18 +4,18 @@
 
 **你再也找不到像我這樣可愛有歌品的情绪少女了**
 
-<!-- ![](https://github-readme-poem.vercel.app/api?source=true&mode=random) -->
+ ![](https://github-readme-poem.vercel.app/api?source=true&mode=random) 
 
-🔭 **正在学习**：`SLAM`、`Navigation`、`ROS2`
+<!--🔭 **正在学习**：`SLAM`、`Navigation`、`ROS2`
 
-🌱 **当前状态**：焦虑于如何提升自己的工程能力。
+🌱 **当前状态**：焦虑于如何提升自己的工程能力。-->
 
 
-<!-- ![](https://github-readme-poem.vercel.app/api?lang=en&source=true&mode=random) -->
+<!-- ![](https://github-readme-poem.vercel.app/api?lang=en&source=true&mode=random) 
 
 Currently learning: `SLAM`, `Navigation`, `ROS2`
 
-And...anxious about developing ability on engineering.
+And...anxious about developing ability on engineering.-->
 
 ## 🌐 Socials
 
