@@ -1,7 +1,5 @@
 # 💫 About Me
 
-**感觉如鱼失水的软件工程大三学生**
-
 **你再也找不到像我這樣可愛有歌品的情绪少女了**
 
  ![](https://github-readme-poem.vercel.app/api?source=true&mode=random) 
